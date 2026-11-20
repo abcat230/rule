@@ -2,12 +2,13 @@ payload:
   - DOMAIN-SUFFIX,adtrafficquality.google
   - DOMAIN-SUFFIX,adxadserv.com
   - DOMAIN-SUFFIX,doubleclick.net
+  - DOMAIN-SUFFIX,trafficjunky.com
   - DOMAIN,6v2p9a8.bkcdn.net
   - DOMAIN,babeannex.work
   - DOMAIN,cdn.storagexhd.com
   - DOMAIN,live.mmcdn.com
   - DOMAIN,mc.yandex.com
   - DOMAIN,n2j9y0x0.bxcdn.net
+  - DOMAIN,pagead2.googlesyndication.com
   - DOMAIN,routr.link
   - DOMAIN,s.magsrv.com
-  - DOMAIN,pagead2.googlesyndication.com

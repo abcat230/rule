@@ -1,6 +1,7 @@
 payload:
   - DOMAIN-KEYWORD,1password
   - DOMAIN-KEYWORD,bitwarden
+  - DOMAIN-KEYWORD,bitwarden
   - DOMAIN-KEYWORD,coinpayment
   - DOMAIN-KEYWORD,lastpass
   - DOMAIN-KEYWORD,paypal
