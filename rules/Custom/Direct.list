@@ -62,6 +62,7 @@ DOMAIN,paymeapi.notey.com
 DOMAIN,s4.notey.com
 
 # Service
+DOMAIN-KEYWORD,sosimhk
 DOMAIN-SUFFIX,birdie.com.hk
 DOMAIN-SUFFIX,hkex.com.hk
 DOMAIN-SUFFIX,tplinkcloud.com
