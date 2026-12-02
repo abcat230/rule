@@ -64,10 +64,11 @@ DOMAIN,s4.notey.com
 # Service
 DOMAIN-KEYWORD,sosimhk
 DOMAIN-SUFFIX,birdie.com.hk
-DOMAIN-SUFFIX,hkex.com.hk
-DOMAIN-SUFFIX,tplinkcloud.com
-DOMAIN-SUFFIX,nvidia.com
 DOMAIN-SUFFIX,hkbn.net
+DOMAIN-SUFFIX,hkex.com.hk
+DOMAIN-SUFFIX,nvidia.com
+DOMAIN-SUFFIX,three.com.hk
+DOMAIN-SUFFIX,tplinkcloud.com
 DOMAIN-SUFFIX,tuielf.com
 
 # Uncategorized
